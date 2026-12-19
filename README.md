@@ -36,7 +36,22 @@ Jejak Cagar Budaya mengumpulkan 12 situs bersejarah Kota Yogyakarta dalam satu p
 
 ### Sumber Foto
 
-ISI: tulis sumber foto yang kamu pakai, misalnya "Foto Taman Sari: nama fotografer, Wikimedia Commons, lisensi CC BY-SA 4.0" atau "Foto dokumentasi pribadi".
+Foto situs dikumpulkan dari internet untuk keperluan akademik (praktikum). Hak cipta foto tetap milik pemilik atau penerbit masing-masing. Sumber per situs:
+
+| Situs | Sumber foto |
+|---|---|
+| Tugu Yogyakarta | [Wikipedia: Tugu Yogyakarta](https://en.wikipedia.org/wiki/Tugu_Yogyakarta) |
+| Stasiun Yogyakarta (Tugu) | [Telkomsel Jelajah: Mengenal 6 Stasiun Yogyakarta yang Bersejarah](https://www.telkomsel.com/en/jelajah/jelajah-nusantara/jelajah-jogja/mengenal-6-stasiun-yogyakarta-yang-bersejarah) |
+| Pasar Beringharjo | [Orami Magazine: Pasar Beringharjo Yogyakarta](https://www.orami.co.id/magazine/pasar-beringharjo-yogyakarta) |
+| Gedung Agung | Kebudayaan Kemdikbud (kebudayaan.kemdikbud.go.id): Gedung Agung, Istana Kepresidenan Yogyakarta |
+| Benteng Vredeburg | [Telkomsel Jelajah: Museum Benteng Vredeburg](https://www.telkomsel.com/en/jelajah/jelajah-nusantara/jelajah-jogja/museum-benteng-vredeburg-wisata-sejarah-keren-di-jogja) |
+| Museum Sonobudoyo | [Museum Sonobudoyo: Sekilas dan Sejarah](https://sonobudoyo.jogjaprov.go.id/id/museum/sekilas-dan-sejarah) |
+| Keraton Yogyakarta | [Kebudayaan Kota Yogyakarta: Kawasan Kraton](https://kebudayaan.jogjakota.go.id/page/index/kawasan-kraton) |
+| Masjid Gedhe Kauman | [Atourin: Masjid Gedhe Kauman](https://atourin.com/destination/yogyakarta/masjid-gedhe-kauman) |
+| Taman Sari | [Wikipedia: Taman Sari Yogyakarta](https://id.wikipedia.org/wiki/Taman_Sari_Yogyakarta) |
+| Panggung Krapyak | [Ambarrukmo: Panggung Krapyak Jogja](https://ambarrukmo.com/panggung-krapyak-jogja/) |
+| Puro Pakualaman | [Kebudayaan Kota Yogyakarta: Puro Pakualaman](https://kebudayaan.jogjakota.go.id/detail/index/858) |
+| Kawasan Kotagede | [Wikipedia: Keraton Kotagede](https://id.wikipedia.org/wiki/Keraton_Kotagede) |
 
 ## Tangkapan Layar
 
